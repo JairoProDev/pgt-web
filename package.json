@@ -36,6 +36,8 @@
     "images:optimize": "npx tsx scripts/optimize-images.ts",
     "images:optimize:tours": "npx tsx scripts/optimize-images.ts --only=brand,tours,pages",
     "images:optimize:blogs": "npx tsx scripts/optimize-images.ts --only=blogs",
+    "media:audit": "npx tsx scripts/audit-media.ts",
+    "media:fix": "npx tsx scripts/audit-media.ts --fix",
     "images:hubs": "python3 scripts/backup-hub-heroes.py && npm run images:apply-local",
     "patch:pages": "python3 scripts/patch-page-types.py",
     "patch:tours": "python3 scripts/patch-tour-content.py",

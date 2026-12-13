@@ -178,20 +178,19 @@ export interface Tour {
   difficulty?: string | null;
   summary?: string | null;
   /**
-   * Public URL or /images/... path. Media uploads come later (Vercel Blob).
+   * URL pública o /images/.... El recuadro de abajo puntúa formato, peso, nombre y ALT (mismo algoritmo que npm run media:audit).
    */
   heroImage?: string | null;
+  /**
+   * ALT 80–140 caracteres: sujeto + lugar. No empieces con «imagen de». Ejemplo: Salkantay SKY 5D trek toward Machu Picchu — Cusco, Peru | Peru Grand Travel
+   */
+  heroImageAlt?: string | null;
   gallery?:
     | {
         url: string;
         id?: string | null;
       }[]
     | null;
-  seo?: {
-    title?: string | null;
-    description?: string | null;
-    canonical?: string | null;
-  };
   itinerary?:
     | {
         day: number;
@@ -231,14 +230,25 @@ export interface Tour {
         id?: string | null;
       }[]
     | null;
-  /**
-   * Parte igual del catálogo. Cualquier editor puede reasignar.
-   */
-  assignee?: ('areli' | 'jairo' | 'lizet' | 'ricardo') | null;
+  seo?: {
+    /**
+     * 50–60 caracteres. Lo que ve Google.
+     */
+    title?: string | null;
+    /**
+     * 120–160 caracteres.
+     */
+    description?: string | null;
+    canonical?: string | null;
+  };
   /**
    * HTML y código libre, como Drupal Full HTML. El equipo SEO puede pegar markup aquí; no está limitado.
    */
   customHtml?: string | null;
+  /**
+   * Parte igual del catálogo. Cualquier editor puede reasignar.
+   */
+  assignee?: ('areli' | 'jairo' | 'lizet' | 'ricardo') | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -260,12 +270,14 @@ export interface Page {
   heroHeadline?: string | null;
   heroSubtitle?: string | null;
   heroEmotionalLine?: string | null;
+  /**
+   * URL pública o /images/.... El recuadro puntúa SEO/LCP de la foto.
+   */
   heroImage?: string | null;
-  seo?: {
-    title?: string | null;
-    description?: string | null;
-    canonical?: string | null;
-  };
+  /**
+   * ALT 80–140 caracteres: sujeto + lugar. No «imagen de».
+   */
+  heroImageAlt?: string | null;
   sections?:
     | {
         heading?: string | null;
@@ -273,10 +285,6 @@ export interface Page {
         id?: string | null;
       }[]
     | null;
-  /**
-   * HTML y código libre, como Drupal Full HTML. El equipo SEO puede pegar markup aquí; no está limitado.
-   */
-  bodyHtml?: string | null;
   childLinks?:
     | {
         path: string;
@@ -290,6 +298,21 @@ export interface Page {
         id?: string | null;
       }[]
     | null;
+  seo?: {
+    /**
+     * 50–60 caracteres. Lo que ve Google.
+     */
+    title?: string | null;
+    /**
+     * 120–160 caracteres.
+     */
+    description?: string | null;
+    canonical?: string | null;
+  };
+  /**
+   * HTML y código libre, como Drupal Full HTML. El equipo SEO puede pegar markup aquí; no está limitado.
+   */
+  bodyHtml?: string | null;
   /**
    * Parte igual del catálogo. Cualquier editor puede reasignar.
    */
@@ -307,14 +330,16 @@ export interface Blog {
   slug: string;
   title: string;
   h1?: string | null;
+  /**
+   * URL pública o /images/.... El recuadro puntúa SEO/LCP de la foto.
+   */
   heroImage?: string | null;
+  /**
+   * ALT 80–140 caracteres: sujeto + lugar. No «imagen de».
+   */
+  heroImageAlt?: string | null;
   intro?: string | null;
   category?: string | null;
-  seo?: {
-    title?: string | null;
-    description?: string | null;
-    canonical?: string | null;
-  };
   sections?:
     | {
         heading?: string | null;
@@ -322,10 +347,13 @@ export interface Blog {
         id?: string | null;
       }[]
     | null;
-  /**
-   * HTML y código libre, como Drupal Full HTML. El equipo SEO puede pegar markup aquí; no está limitado.
-   */
-  bodyHtml?: string | null;
+  faq?:
+    | {
+        q: string;
+        a: string;
+        id?: string | null;
+      }[]
+    | null;
   relatedTourSlugs?:
     | {
         slug: string;
@@ -334,6 +362,21 @@ export interface Blog {
     | null;
   publishedAt?: string | null;
   modifiedAt?: string | null;
+  seo?: {
+    /**
+     * 50–60 caracteres. Lo que ve Google.
+     */
+    title?: string | null;
+    /**
+     * 120–160 caracteres.
+     */
+    description?: string | null;
+    canonical?: string | null;
+  };
+  /**
+   * HTML y código libre, como Drupal Full HTML. El equipo SEO puede pegar markup aquí; no está limitado.
+   */
+  bodyHtml?: string | null;
   /**
    * Parte igual del catálogo. Cualquier editor puede reasignar.
    */
@@ -462,18 +505,12 @@ export interface ToursSelect<T extends boolean = true> {
   difficulty?: T;
   summary?: T;
   heroImage?: T;
+  heroImageAlt?: T;
   gallery?:
     | T
     | {
         url?: T;
         id?: T;
-      };
-  seo?:
-    | T
-    | {
-        title?: T;
-        description?: T;
-        canonical?: T;
       };
   itinerary?:
     | T
@@ -514,8 +551,15 @@ export interface ToursSelect<T extends boolean = true> {
         name?: T;
         id?: T;
       };
-  assignee?: T;
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        canonical?: T;
+      };
   customHtml?: T;
+  assignee?: T;
   updatedAt?: T;
   createdAt?: T;
 }
@@ -534,13 +578,7 @@ export interface PagesSelect<T extends boolean = true> {
   heroSubtitle?: T;
   heroEmotionalLine?: T;
   heroImage?: T;
-  seo?:
-    | T
-    | {
-        title?: T;
-        description?: T;
-        canonical?: T;
-      };
+  heroImageAlt?: T;
   sections?:
     | T
     | {
@@ -548,7 +586,6 @@ export interface PagesSelect<T extends boolean = true> {
         body?: T;
         id?: T;
       };
-  bodyHtml?: T;
   childLinks?:
     | T
     | {
@@ -562,6 +599,14 @@ export interface PagesSelect<T extends boolean = true> {
         slug?: T;
         id?: T;
       };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        canonical?: T;
+      };
+  bodyHtml?: T;
   assignee?: T;
   updatedAt?: T;
   createdAt?: T;
@@ -576,15 +621,9 @@ export interface BlogsSelect<T extends boolean = true> {
   title?: T;
   h1?: T;
   heroImage?: T;
+  heroImageAlt?: T;
   intro?: T;
   category?: T;
-  seo?:
-    | T
-    | {
-        title?: T;
-        description?: T;
-        canonical?: T;
-      };
   sections?:
     | T
     | {
@@ -592,7 +631,13 @@ export interface BlogsSelect<T extends boolean = true> {
         body?: T;
         id?: T;
       };
-  bodyHtml?: T;
+  faq?:
+    | T
+    | {
+        q?: T;
+        a?: T;
+        id?: T;
+      };
   relatedTourSlugs?:
     | T
     | {
@@ -601,6 +646,14 @@ export interface BlogsSelect<T extends boolean = true> {
       };
   publishedAt?: T;
   modifiedAt?: T;
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        canonical?: T;
+      };
+  bodyHtml?: T;
   assignee?: T;
   updatedAt?: T;
   createdAt?: T;

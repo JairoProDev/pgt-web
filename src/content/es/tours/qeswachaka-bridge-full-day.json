@@ -1,0 +1,88 @@
+{
+  "slug": "qeswachaka-bridge-full-day",
+  "title": "Tour Puente Inca Q’eswachaka Full Day desde Cusco",
+  "h1": "Puente Inca de Q’eswachaka Full Day",
+  "seo": {
+    "title": "Tour Puente Q’eswachaka Full Day desde Cusco (2026)",
+    "description": "Cruza el último puente de cuerda inca en Q’eswachaka (3.700 m). Tour full day desde Cusco con 4 lagunas, guía bilingüe, desayuno y almuerzo. Desde US$ 90.",
+    "canonical": "/es/tour/qeswachaka-bridge-full-day/"
+  },
+  "priceFrom": 90,
+  "currency": "USD",
+  "duration": "1 día (~12–13 h)",
+  "difficulty": "Moderado",
+  "categories": ["Tours de un día en Cusco", "Cultura", "Grupo compartido"],
+  "heroImage": "/images/content/tour/qeswachaka-bridge-full-day/hero.webp",
+  "heroImageAlt": "Viajero cruzando el puente de cuerda inca Q’eswachaka sobre el cañón del Apurímac cerca de Cusco",
+  "gallery": [
+    "/images/content/tour/qeswachaka-bridge-full-day/hero.webp",
+    "/images/content/tour/qeswachaka-bridge-full-day/gallery/01.webp",
+    "/images/content/tour/qeswachaka-bridge-full-day/gallery/02.webp",
+    "/images/content/tour/qeswachaka-bridge-full-day/gallery/03.webp",
+    "/images/content/tour/qeswachaka-bridge-full-day/gallery/04.webp"
+  ],
+  "galleryAlt": [
+    "Puente de cuerda inca Q’eswachaka sobre el cañón del Apurímac",
+    "Caminando el puente de ichu con paredes del cañón",
+    "Paisaje del tour full day a Q’eswachaka desde Cusco",
+    "Detalle del puente reconstruido por la comunidad",
+    "Experiencia Puente Inca de Q’eswachaka full day"
+  ],
+  "summary": "Salida temprano desde Cusco hacia cuatro lagunas de altura (Pomacanchi, Acopia, Asnaqocha y Pampamarca o Tungasuca) y cruce de Q’eswachaka, el último puente colgante inca de Perú, reconstruido cada junio con ichu por las comunidades locales sobre el río Apurímac a 3.700 m (12.139 ft).",
+  "customHtml": "<div class=\"not-prose mt-8 space-y-8\"><div class=\"grid gap-3 sm:grid-cols-2 lg:grid-cols-3\"><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Duración</p><p class=\"mt-1 text-stone-900\">Full day · ~12–13 horas</p></div><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Dificultad</p><p class=\"mt-1 text-stone-900\">Moderado · cruce del puente</p></div><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Altitud máx.</p><p class=\"mt-1 text-stone-900\">~3.700 m / 12.139 ft</p></div><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Tipo</p><p class=\"mt-1 text-stone-900\">Grupo compartido</p></div><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Mejor temporada</p><p class=\"mt-1 text-stone-900\">Abr–oct (estación seca)</p></div><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Idiomas</p><p class=\"mt-1 text-stone-900\">Español / inglés</p></div></div><div class=\"rounded-xl border border-stone-200 bg-stone-50 p-5\"><h3 class=\"text-lg font-semibold text-pgt-blue\">Por qué este day trip</h3><ul class=\"mt-3 space-y-2 text-stone-700\"><li><strong>Último puente de cuerda inca en uso</strong>: se reconstruye a mano con ichu la primera semana de junio.</li><li><strong>Cuatro lagunas en la ruta</strong>: Pomacanchi, Acopia, Asnaqocha y Pampamarca o Tungasuca.</li><li><strong>Cultura viva</strong>: pago a la Pachamama antes de la reconstrucción; cruzas el mismo tramo que mantienen las comunidades.</li><li><strong>Fotos del cañón del Apurímac</strong>: pasarela estrecha (~1,2 m de ancho, ~33 m de largo) con altura real.</li><li><strong>Operador con licencia en Cusco</strong>: pickup en hotel, guía bilingüe, desayuno y almuerzo incluidos.</li></ul></div><div class=\"rounded-xl border-l-4 border-pgt-blue bg-white p-5 shadow-sm\"><p class=\"text-sm leading-relaxed text-stone-700\"><strong>Dónde:</strong> provincia de Canas, región Cusco (PE-CUS). Puente a ~3.700 m sobre el Apurímac. Ideal después de 1 noche en Cusco si te afecta la altura; no es actividad del día 0 desde Lima.</p></div></div>",
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Cusco → 4 lagunas → puente Q’eswachaka → Cusco",
+      "body": "Recojo en tu hotel de Cusco alrededor de las 5:00 am. Viaje hacia Acomayo y las lagunas de altura Pomacanchi, Acopia, Asnaqocha y Pampamarca o Tungasuca: fotos, caminatas cortas y avistamiento de aves y paisajes de totora.\n\nContinuamos a la provincia de Canas hasta Q’eswachaka (3.700 m / 12.139 ft). El puente se reconstruye cada año con ichu; las comunidades realizan el pago a la Pachamama antes del trabajo. Cruzas de ida y vuelta el mismo tramo (~1,2 m de ancho, ~33 m de largo) con tu guía.\n\nTras fotos y tiempo libre en el mirador, retorno a Cusco y drop-off en tu hotel por la tarde-noche. El alojamiento en Cusco no está incluido."
+    }
+  ],
+  "included": [
+    "Transporte ida y vuelta Cusco – lagunas – Q’eswachaka – Cusco",
+    "Guía profesional bilingüe (español / inglés)",
+    "Entradas según corresponda a la visita",
+    "Desayuno",
+    "Almuerzo",
+    "Botiquín de primeros auxilios",
+    "Balón de oxígeno para soporte en altura"
+  ],
+  "excluded": [
+    "Hotel en Cusco (noche no incluida)",
+    "Cena y bebidas extras",
+    "Seguro de viaje",
+    "Propinas",
+    "Gastos personales y souvenirs",
+    "Vuelos nacionales o internacionales"
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tan difícil es cruzar el puente Q’eswachaka?",
+      "a": "Moderado. Gran parte del día es en vehículo con caminatas cortas en las lagunas. El puente es estrecho y alto: si tienes vértigo fuerte, avísanos por WhatsApp antes de reservar."
+    },
+    {
+      "q": "¿Debo aclimatarme antes?",
+      "a": "Sí. El puente está cerca de 3.700 m. Planifica al menos una noche en Cusco (o Valle Sagrado) antes. No lo recomendamos como primera actividad al llegar desde el nivel del mar."
+    },
+    {
+      "q": "¿Cuándo se reconstruye el puente?",
+      "a": "Las comunidades lo reconstruyen con ichu la primera semana de junio. El tour opera cuando el puente está abierto; en estación seca (abr–oct) suele haber mejores vistas."
+    },
+    {
+      "q": "¿Qué debo llevar?",
+      "a": "Pasaporte o DNI, mochila ligera, botella de agua, protector solar, lentes, sombrero, capas (día andino cálido / viento fresco), poncho, zapatos cerrados cómodos, cámara, medicinas personales y billetes pequeños en soles."
+    },
+    {
+      "q": "¿El desayuno está incluido? Vi listas contradictorias.",
+      "a": "Sí: desayuno y almuerzo van incluidos. Cena y noches de hotel en Cusco no. Escríbenos por WhatsApp si necesitas salida privada o hotel."
+    },
+    {
+      "q": "¿Puedo combinarlo con Maras, Moray o Humantay?",
+      "a": "Normalmente en días distintos. Envíanos tus fechas y armamos la secuencia sin dos pickups muy tempranos seguidos."
+    }
+  ],
+  "relatedTourSlugs": [
+    "laguna-humantay-full-day",
+    "salineras-maras-moray",
+    "planetario-cusco"
+  ]
+}

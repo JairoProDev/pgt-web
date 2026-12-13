@@ -83,10 +83,17 @@ export const Pages: CollectionConfig = {
               name: "heroImage",
               type: "text",
               admin: {
-                description: "URL pública o /images/.... Vista previa abajo.",
+                description: "URL pública o /images/.... El recuadro puntúa SEO/LCP de la foto.",
                 components: {
                   afterInput: ["/payload/components/ImageUrlPreview.tsx#default"],
                 },
+              },
+            },
+            {
+              name: "heroImageAlt",
+              type: "text",
+              admin: {
+                description: "ALT 80–140 caracteres: sujeto + lugar. No «imagen de».",
               },
             },
             {

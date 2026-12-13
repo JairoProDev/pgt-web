@@ -113,10 +113,18 @@ export const Tours: CollectionConfig = {
               type: "text",
               admin: {
                 description:
-                  "URL pública o /images/.... Vista previa abajo. Subida de archivos llega con Blob (gratis no cubre storage de Payload en Vercel).",
+                  "URL pública o /images/.... El recuadro de abajo puntúa formato, peso, nombre y ALT (mismo algoritmo que npm run media:audit).",
                 components: {
                   afterInput: ["/payload/components/ImageUrlPreview.tsx#default"],
                 },
+              },
+            },
+            {
+              name: "heroImageAlt",
+              type: "text",
+              admin: {
+                description:
+                  "ALT 80–140 caracteres: sujeto + lugar. No empieces con «imagen de». Ejemplo: Salkantay SKY 5D trek toward Machu Picchu — Cusco, Peru | Peru Grand Travel",
               },
             },
             {

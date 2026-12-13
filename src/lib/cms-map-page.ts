@@ -17,6 +17,7 @@ export type CmsPage = {
   heroSubtitle?: string | null;
   heroEmotionalLine?: string | null;
   heroImage?: string | null;
+  heroImageAlt?: string | null;
   seo?: SeoGroup;
   sections?: SectionItem[];
   bodyHtml?: string | null;
@@ -48,6 +49,7 @@ export function mapCmsPage(doc: CmsPage): PageContent | undefined {
     heroHeadline: doc.heroHeadline || undefined,
     heroSubtitle: doc.heroSubtitle || undefined,
     heroImage: doc.heroImage || undefined,
+    heroImageAlt: doc.heroImageAlt || undefined,
     sections: (doc.sections ?? []).map((row) => ({
       heading: row.heading || "",
       body: row.body || "",
@@ -74,6 +76,7 @@ export function pageToCmsFields(page: PageContent, market: MarketId) {
     heroSubtitle: page.heroSubtitle || "",
     heroEmotionalLine: page.heroEmotionalLine || "",
     heroImage: page.heroImage || "",
+    heroImageAlt: page.heroImageAlt || "",
     seo: {
       title: page.seo?.title || page.title,
       description: page.seo?.description || "",

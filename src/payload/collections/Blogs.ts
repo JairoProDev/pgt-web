@@ -69,10 +69,17 @@ export const Blogs: CollectionConfig = {
               name: "heroImage",
               type: "text",
               admin: {
-                description: "URL pública o /images/.... Vista previa abajo.",
+                description: "URL pública o /images/.... El recuadro puntúa SEO/LCP de la foto.",
                 components: {
                   afterInput: ["/payload/components/ImageUrlPreview.tsx#default"],
                 },
+              },
+            },
+            {
+              name: "heroImageAlt",
+              type: "text",
+              admin: {
+                description: "ALT 80–140 caracteres: sujeto + lugar. No «imagen de».",
               },
             },
             { name: "intro", type: "textarea" },
@@ -84,6 +91,15 @@ export const Blogs: CollectionConfig = {
               fields: [
                 { name: "heading", type: "text" },
                 { name: "body", type: "textarea" },
+              ],
+            },
+            {
+              name: "faq",
+              type: "array",
+              labels: { singular: "FAQ", plural: "FAQs" },
+              fields: [
+                { name: "q", type: "text", required: true },
+                { name: "a", type: "textarea", required: true },
               ],
             },
             {

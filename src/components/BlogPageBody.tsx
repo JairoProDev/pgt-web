@@ -12,13 +12,15 @@ import { copyFor } from "@/lib/market-copy";
 import { blogLanguageAlternates } from "@/lib/hreflang";
 import { blogPath, blogsIndexPath, withMarketPrefix, MARKETS, type MarketId } from "@/lib/markets";
 import { contentPageTitle, openGraphImage } from "@/lib/metadata";
-import { articleSchema, breadcrumbSchema } from "@/lib/schema";
+import { articleSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { siteConfig } from "@/lib/site";
 import type { BlogPost } from "@/lib/types";
 
 type Chrome = {
   eyebrow: (date: string) => string;
   relatedHeading: string;
+  tocHeading: string;
+  faqHeading: string;
   ctaTitle: string;
   ctaBody: string;
   ctaLabel: string;
@@ -29,6 +31,8 @@ const CHROME: Record<MarketId, Chrome> = {
   en: {
     eyebrow: (date) => `Peru Travel · Updated ${date}`,
     relatedHeading: "Tours mentioned in this guide",
+    tocHeading: "In this guide",
+    faqHeading: "Questions travelers ask before they book",
     ctaTitle: "Ready to turn this guide into a real itinerary?",
     ctaBody: "Tell us your dates and group size — we reply on WhatsApp with options and prices.",
     ctaLabel: "Chat with our Cusco team",
@@ -37,6 +41,8 @@ const CHROME: Record<MarketId, Chrome> = {
   es: {
     eyebrow: (date) => `Guía de viaje · Actualizado ${date}`,
     relatedHeading: "Tours mencionados en esta guía",
+    tocHeading: "En esta guía",
+    faqHeading: "Preguntas antes de reservar",
     ctaTitle: "¿Convertimos esta guía en un itinerario real?",
     ctaBody: "Cuéntanos fechas y tamaño del grupo — respondemos por WhatsApp con opciones y precios.",
     ctaLabel: "Hablar con el equipo en Cusco",
@@ -45,6 +51,8 @@ const CHROME: Record<MarketId, Chrome> = {
   pt: {
     eyebrow: (date) => `Guia de viagem · Atualizado ${date}`,
     relatedHeading: "Pacotes mencionados neste guia",
+    tocHeading: "Neste guia",
+    faqHeading: "Perguntas antes de reservar",
     ctaTitle: "Vamos transformar este guia em um roteiro real?",
     ctaBody: "Envie datas e tamanho do grupo — respondemos no WhatsApp com opções e preços.",
     ctaLabel: "Falar com a equipe em Cusco",
@@ -71,6 +79,16 @@ export function blogMetadata(blog: BlogPost, market: MarketId): Metadata {
   };
 }
 
+function sectionHeadingId(heading: string) {
+  return heading
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "")
+    .slice(0, 80);
+}
+
 export function BlogPageBody({ blog, market }: { blog: BlogPost; market: MarketId }) {
   const copy = copyFor(market);
   const chrome = CHROME[market];
@@ -84,6 +102,9 @@ export function BlogPageBody({ blog, market }: { blog: BlogPost; market: MarketI
   const waMessage = blogWhatsAppMessage(blog.h1, market);
   const packagesHref = withMarketPrefix(market, "/packages/");
   const mpHref = withMarketPrefix(market, "/machu-picchu-packages/");
+
+  const faqs = blog.faq ?? [];
+  const showToc = blog.sections.length >= 3;
 
   return (
     <>
@@ -102,6 +123,7 @@ export function BlogPageBody({ blog, market }: { blog: BlogPost; market: MarketI
             { name: copy.blog, url: `${siteConfig.baseUrl}${blogsIndexPath(market)}` },
             { name: blog.h1, url },
           ]),
+          ...(faqs.length > 0 ? [faqSchema(faqs)] : []),
         ]}
       />
 
@@ -110,7 +132,7 @@ export function BlogPageBody({ blog, market }: { blog: BlogPost; market: MarketI
           <div className="relative aspect-[16/9] max-h-[480px] w-full bg-stone-100">
             <Image
               src={blog.heroImage}
-              alt={blog.h1}
+              alt={blog.heroImageAlt || blog.h1}
               fill
               preload
               fetchPriority="high"
@@ -131,26 +153,72 @@ export function BlogPageBody({ blog, market }: { blog: BlogPost; market: MarketI
             <p className="mt-6 text-lg leading-relaxed text-stone-600">{blog.intro}</p>
           ) : null}
 
+          {showToc ? (
+            <nav
+              aria-label={chrome.tocHeading}
+              className="mt-8 rounded-xl border border-stone-200 bg-stone-50 px-5 py-4"
+            >
+              <p className="text-xs font-semibold uppercase tracking-wide text-stone-500">
+                {chrome.tocHeading}
+              </p>
+              <ol className="mt-3 space-y-1.5 text-sm">
+                {blog.sections.map((section) => {
+                  const id = sectionHeadingId(section.heading);
+                  return (
+                    <li key={id}>
+                      <a
+                        href={`#${id}`}
+                        className="text-pgt-blue underline-offset-2 hover:underline"
+                      >
+                        {localizeGenericHeading(section.heading, market)}
+                      </a>
+                    </li>
+                  );
+                })}
+              </ol>
+            </nav>
+          ) : null}
+
           <div className="prose-pgt mt-8">
             {blog.bodyHtml ? (
               <div dangerouslySetInnerHTML={{ __html: blog.bodyHtml }} />
             ) : null}
-            {blog.sections.map((section, index) => (
-              <section key={`${section.heading}-${index}`}>
+            {blog.sections.map((section, index) => {
+              const id = sectionHeadingId(section.heading);
+              return (
+              <section key={`${id}-${index}`} id={id} className="scroll-mt-24">
                 <h2>{localizeGenericHeading(section.heading, market)}</h2>
                 {section.body.split(/\n\n+/).map((para) => (
-                  <p key={para.slice(0, 60)}>{para}</p>
+                  <p key={para.slice(0, 80)}>{para}</p>
                 ))}
                 {index === 0 && (
                   <BlogLeadCTA message={waMessage} slug={blog.slug} pagePath={path} />
                 )}
               </section>
-            ))}
+              );
+            })}
           </div>
 
           {blog.sections.length === 0 && (
             <BlogLeadCTA message={waMessage} slug={blog.slug} pagePath={path} />
           )}
+
+          {faqs.length > 0 ? (
+            <section id="faq" className="mt-12 border-t border-stone-200 pt-10">
+              <h2 className="text-2xl font-bold text-stone-900">{chrome.faqHeading}</h2>
+              <dl className="mt-6 space-y-4">
+                {faqs.map((item) => (
+                  <div
+                    key={item.q}
+                    className="rounded-xl border border-stone-200 bg-stone-50 px-5 py-4"
+                  >
+                    <dt className="font-semibold text-stone-900">{item.q}</dt>
+                    <dd className="mt-2 text-sm leading-relaxed text-stone-600">{item.a}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          ) : null}
 
           <RelatedTours
             tours={relatedTours}

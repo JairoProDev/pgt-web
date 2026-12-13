@@ -1,38 +1,90 @@
 {
   "slug": "qeswachaka-bridge-full-day",
-  "title": "Q’eswachaka Bridge Full-Day Tour from Cusco",
+  "title": "Q’eswachaka Inca Bridge Full-Day Tour from Cusco",
   "h1": "Inca Bridge of Q’eswachaka Full Day",
   "seo": {
-    "title": "Q’eswachaka Bridge Full-Day Tour from Cusco",
-    "description": "Visit Peru’s last remaining Inca suspension bridge on a unique cultural day tour from Cusco and surrounding Sacred Valley area.",
+    "title": "Q’eswachaka Bridge Full-Day Tour from Cusco (2026)",
+    "description": "Cross Peru’s last Inca rope bridge at Q’eswachaka (3,700 m). Full-day tour from Cusco with 4 lagoons, bilingual guide, breakfast and lunch. From US$ 90.",
     "canonical": "/tour/qeswachaka-bridge-full-day/"
   },
   "priceFrom": 90,
   "currency": "USD",
-  "duration": "1 day",
-  "difficulty": null,
-  "categories": [],
+  "duration": "1 day (~12–13 h)",
+  "difficulty": "Moderate",
+  "categories": ["Day Tours in Cusco", "Culture", "Shared Group"],
   "heroImage": "/images/content/tour/qeswachaka-bridge-full-day/hero.webp",
+  "heroImageAlt": "Traveler crossing the handmade Q’eswachaka Inca rope bridge over the Apurímac River gorge near Cusco",
   "gallery": [
     "/images/content/tour/qeswachaka-bridge-full-day/hero.webp",
-    "/images/content/tour/qeswachaka-bridge-full-day/gallery/01.webp"
+    "/images/content/tour/qeswachaka-bridge-full-day/gallery/01.webp",
+    "/images/content/tour/qeswachaka-bridge-full-day/gallery/02.webp",
+    "/images/content/tour/qeswachaka-bridge-full-day/gallery/03.webp",
+    "/images/content/tour/qeswachaka-bridge-full-day/gallery/04.webp"
   ],
-  "summary": "Visit Peru’s last remaining Inca suspension bridge on a unique cultural day tour from Cusco and surrounding Sacred Valley area.",
+  "galleryAlt": [
+    "Q’eswachaka Inca rope bridge spanning the Apurímac canyon",
+    "Walking the ichu-grass bridge with canyon walls around you",
+    "Full-day Q’eswachaka tour landscape near Cusco",
+    "Community-rebuilt Inca bridge detail and surrounding peaks",
+    "Inca Bridge of Q’eswachaka full-day experience"
+  ],
+  "summary": "Leave Cusco before dawn for four highland lagoons (Pomacanchi, Acopia, Asnaqocha, and Pampamarca or Tungasuca), then cross Q’eswachaka — Peru’s last Inca suspension bridge — rebuilt each June with ichu grass by the local communities above the Apurímac River at 3,700 m (12,139 ft).",
+  "customHtml": "<div class=\"not-prose mt-8 space-y-8\"><div class=\"grid gap-3 sm:grid-cols-2 lg:grid-cols-3\"><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Duration</p><p class=\"mt-1 text-stone-900\">Full day · ~12–13 hours</p></div><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Difficulty</p><p class=\"mt-1 text-stone-900\">Moderate · bridge crossing</p></div><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Max altitude</p><p class=\"mt-1 text-stone-900\">~3,700 m / 12,139 ft</p></div><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Tour type</p><p class=\"mt-1 text-stone-900\">Shared group</p></div><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Best season</p><p class=\"mt-1 text-stone-900\">Apr–Oct (dry season)</p></div><div class=\"rounded-xl border border-stone-200 bg-white p-4\"><p class=\"text-xs font-semibold uppercase tracking-wide text-pgt-orange\">Languages</p><p class=\"mt-1 text-stone-900\">English / Spanish</p></div></div><div class=\"rounded-xl border border-stone-200 bg-stone-50 p-5\"><h3 class=\"text-lg font-semibold text-pgt-blue\">Why this day trip</h3><ul class=\"mt-3 space-y-2 text-stone-700\"><li><strong>Last Inca rope bridge still in use</strong> — rebuilt by hand with ichu every first week of June.</li><li><strong>Four lagoons en route</strong> — Pomacanchi, Acopia, Asnaqocha, and Pampamarca or Tungasuca.</li><li><strong>Living culture</strong> — payment to Pachamama before the rebuild; you walk the same span the communities maintain.</li><li><strong>Apurímac gorge photos</strong> — narrow walkway (~1.2 m wide, ~33 m long) with real height exposure.</li><li><strong>Licensed Cusco operator</strong> — hotel pickup, bilingual guide, breakfast and lunch included.</li></ul></div><div class=\"rounded-xl border-l-4 border-pgt-blue bg-white p-5 shadow-sm\"><p class=\"text-sm leading-relaxed text-stone-700\"><strong>Where:</strong> Canas province, Cusco region (PE-CUS). Bridge at ~3,700 m over the Apurímac. Ideal after 1 night in Cusco if you are sensitive to altitude — not a day-zero activity from Lima.</p></div></div>",
   "itinerary": [
     {
       "day": 1,
-      "title": "Day 1: Inca Bridge of Q'eswachaka Full Day - Group Tour",
-      "body": "In combined timing, around 5:00 am, we will pick you up from your hotel in the morning to go to Acomayo, where we will visit the Pomacanchi, Acopia, Asnaqocha, and Pampamarca or Tungasuca lakes. In these lakes, people usually can fish, camp in totora reed huts, and we will have time to observe different species of flora and fauna in each lake. After visiting the lakes, we will head to the Canas province, continuing until our main destination, the Inca bridge of Q’eswachaka (3,700 meters/12,139 feet above sea level). With a length of 1.20 meters and a width of 33 meters, this bridge is rebuilt by hand by the local residents using “ichu”. To protect the work that they will do, the locals perform the “payment to Pacha Mama” ceremony beforehand. We will cross the suspended Inca bridge going and coming back, where you will need courage to cross it. It’s a very special experience that you cannot miss since it is one of the bridges that has maintained its traditional construction since Inca times. You will be able to take beautiful photos of an authentic and unique panorama. Once visited, we will return to Cusco and drop you off at your hotel. Overnight: Hotel in Cusco (not included) <div class=\"gdlr-core-title-item gdlr-core-item-pdb clearfix gdlr-core-left-align gdlr-core-title-item-caption-bottom gdlr-core-item-pdlr\" style=\"padding-bottom: 35px ;\""
+      "title": "Cusco → 4 lagoons → Q’eswachaka bridge → Cusco",
+      "body": "Pickup from your Cusco hotel around 5:00 am. Drive south toward Acomayo and the highland lagoons of Pomacanchi, Acopia, Asnaqocha, and Pampamarca or Tungasuca — time for photos, short walks, and spotting local birds and totora landscapes.\n\nContinue into Canas province to Q’eswachaka (3,700 m / 12,139 ft). The bridge is rebuilt each year with ichu grass; communities perform a payment to Pachamama before the work. Cross and return on the same span (~1.2 m wide, ~33 m long) with your guide.\n\nAfter photos and free time at the viewpoint, return to Cusco and drop-off at your hotel in the evening. Overnight in Cusco is not included."
     }
   ],
   "included": [
-    "Day 1: - Transportation ; - Guide ; - Entrance Tickets ; - Breakfast ; - Lunch ; - First aid kit ; - Oxygen Balloon"
+    "Round-trip transport Cusco – lagoons – Q’eswachaka – Cusco",
+    "Professional bilingual guide (English / Spanish)",
+    "Entrance tickets as required for the visit",
+    "Breakfast",
+    "Lunch",
+    "First-aid kit",
+    "Oxygen balloon for altitude support"
   ],
   "excluded": [
-    "Breakfast",
-    "Dinner",
-    "Air flights",
-    "Travel insurance"
+    "Hotel in Cusco (overnight not included)",
+    "Dinner and extra drinks",
+    "Travel insurance",
+    "Tips / gratuities",
+    "Personal expenses and souvenirs",
+    "Domestic or international flights"
   ],
-  "relatedTourSlugs": []
+  "faq": [
+    {
+      "q": "How difficult is the Q’eswachaka bridge crossing?",
+      "a": "Moderate. Most of the day is by vehicle with short walks at the lagoons. The bridge itself is narrow and high — if you have strong vertigo, tell us on WhatsApp before booking and we advise honestly."
+    },
+    {
+      "q": "Do I need to acclimatize first?",
+      "a": "Yes. The bridge sits near 3,700 m. Plan at least one night in Cusco (or the Sacred Valley) before this day trip. We do not recommend it as your first activity after landing from sea level."
+    },
+    {
+      "q": "When is the bridge rebuilt?",
+      "a": "Local communities rebuild Q’eswachaka with ichu grass in the first week of June each year. The tour runs year-round when the bridge is open; dry season (Apr–Oct) usually has clearer views."
+    },
+    {
+      "q": "What should I bring?",
+      "a": "Passport or ID, light daypack, water bottle, sunscreen, sunglasses, hat, layers (Andean days warm / wind cool), rain poncho, comfortable closed shoes, camera, personal meds, and small bills in soles for snacks or tips."
+    },
+    {
+      "q": "Is breakfast really included? I saw conflicting lists online.",
+      "a": "Yes — breakfast and lunch are included on this full-day departure. Dinner and hotel nights in Cusco are not. Ask on WhatsApp if you need a private departure or hotel add-on."
+    },
+    {
+      "q": "Can I combine this with Maras, Moray or Humantay?",
+      "a": "Usually on different days. Message us with your dates and we sequence day tours without stacking two early pickups back-to-back."
+    }
+  ],
+  "relatedTourSlugs": [
+    "humantay-lake-full-day",
+    "maras-moray-and-the-salineras-full-day",
+    "tour-south-valley-cusco",
+    "cusco-planetarium",
+    "rainbow-mountain-full-day"
+  ]
 }

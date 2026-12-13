@@ -17,6 +17,7 @@ export type CmsTour = {
   difficulty?: string | null;
   summary?: string | null;
   heroImage?: string | null;
+  heroImageAlt?: string | null;
   gallery?: ArrayItem[];
   seo?: SeoGroup;
   itinerary?: ItineraryItem[];
@@ -57,6 +58,7 @@ export function mapCmsTour(doc: CmsTour): Tour | undefined {
     difficulty: doc.difficulty || undefined,
     categories: strings(doc.categories, "name"),
     heroImage: doc.heroImage || "",
+    heroImageAlt: doc.heroImageAlt || undefined,
     gallery: strings(doc.gallery, "url"),
     summary: doc.summary || "",
     itinerary: (doc.itinerary ?? [])
@@ -88,6 +90,7 @@ export function tourToCmsFields(tour: Tour, market: MarketId) {
     difficulty: tour.difficulty || "",
     summary: tour.summary || "",
     heroImage: tour.heroImage || "",
+    heroImageAlt: tour.heroImageAlt || "",
     gallery: (tour.gallery ?? []).map((url) => ({ url })),
     seo: {
       title: tour.seo?.title || tour.title,

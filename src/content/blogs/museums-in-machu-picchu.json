@@ -1,31 +1,48 @@
 {
   "slug": "museums-in-machu-picchu",
-  "title": "Museums in Machu Picchu: A Guide to the Hidden History of the Inca Citadel 2026 | Travel guide",
+  "title": "Museums in Machu Picchu and Cusco: Site Museum, Casa Concha, and what to see before the ticket",
   "seo": {
-    "title": "Museums in Machu Picchu: A Guide to the Hidden History of the Inca Citadel 2026 | Travel guide",
-    "description": "Discover the top museums in Machu Picchu for 2026. Explore Incan history, site museums, and expert travel tips for a sophisticated Peruvian adventure.",
+    "title": "Museums in Machu Picchu 2026: Site Museum & Casa Concha",
+    "description": "The Manuel Chávez Ballón Site Museum near Puente Ruinas, Casa Concha in Cusco, and how a licensed operator sequences museums with your Circuit 1–3 ticket.",
     "canonical": "/blog/museums-in-machu-picchu/"
   },
-  "h1": "Museums in Machu Picchu: A Guide to the Hidden History of the Inca Citadel 2026",
+  "h1": "Museums in Machu Picchu: where the artifacts actually are",
   "publishedAt": "2026-02-24T15:00:00-05:00",
-  "modifiedAt": "2026-02-25T09:14:54-05:00",
+  "modifiedAt": "2026-09-04T11:00:00-05:00",
   "heroImage": "/images/content/blog/museums-in-machu-picchu/hero.webp",
-  "intro": "Classic Machu Picchu 5D/4N Cusco, Sacred Valley & Machu Picchu. View Tour Machu Picchu Challenge 8D/7N Cusco, Sacred Valley Humantay Lagoon, Rainbow Mountain & Machu Picchu. View Tour Colonial Lima and Sacred land of the Incas 7D/6N Lima, Cusco, Sacred Valley & Machu Picchu. View Tour Spectacular Peru 10D/9N Lima, Cusco, Machu Picchu & Lake Titicaca. View Tour Origins of the Incas 10D/9N Lima, Cusco, Sacred Valley, Machu Picchu & Lake Titicaca. View Tour Facebook icon Twitter icon Pinterest icon",
+  "intro": "Most “things inside the citadel” stayed in the stone. The portable finds — ceramics, metal, human remains from early excavations — live in museums in Aguas Calientes and Cusco. If you only walk a timed circuit, you miss the context. This is the sequence our Cusco team uses with Classic and Express Machu Picchu packages.",
   "sections": [
     {
-      "heading": "Experiences",
-      "body": "Classic Machu Picchu 5D/4N Cusco, Sacred Valley & Machu Picchu. View Tour Machu Picchu Challenge 8D/7N Cusco, Sacred Valley Humantay Lagoon, Rainbow Mountain & Machu Picchu. View Tour Colonial Lima and Sacred land of the Incas 7D/6N Lima, Cusco, Sacred Valley & Machu Picchu. View Tour Spectacular Peru 10D/9N Lima, Cusco, Machu Picchu & Lake Titicaca. View Tour Origins of the Incas 10D/9N Lima, Cusco, Sacred Valley, Machu Picchu & Lake Titicaca. View Tour Facebook icon Twitter icon Pinterest icon mail LinkedIn icon Telegram icon Filed under Cusco 238 message-square Be the first to comment"
+      "heading": "Museo de Sitio Manuel Chávez Ballón (Aguas Calientes)",
+      "body": "The Site Museum sits near Puente Ruinas, below the citadel, not inside your Circuit 2 loop. It explains construction, daily life, and the 1911–present excavation story. Go the afternoon you arrive in Aguas Calientes, or after you descend by bus (Consettur), when legs are tired and the citadel slot is done.\n\nIt is not a substitute for the ticketed circuit. It is the place to understand why Circuit 3’s Temple of the Sun sector looks the way it does. Carry the same passport you used for TuBoleto."
     },
     {
-      "heading": "Post navigation",
-      "body": "arrow-left Previous Post Previous 10 Magical Family Packages to Lima: The Ultimate Guide to Peru’s Coastal Gem arrow-right Next Post Next Holy Week Traditions in Peru: A Traveler’s Guide"
+      "heading": "Casa Concha and Museo Inka (Cusco)",
+      "body": "Yale returned a large Machu Picchu collection to Peru; much of what travelers can see is in Casa Concha (Universidad Nacional de San Antonio Abad) in Cusco. Pair it with the Museo Inka if you have an acclimatization day before the train.\n\nAltitude: do museums in Cusco on day 1–2, then Sacred Valley, then Machu Picchu. Do not climb Huayna Picchu (Circuit 3A) the morning after landing from Lima."
+    },
+    {
+      "heading": "How we attach museums to a real itinerary",
+      "body": "A 2-day Incredible Machu Picchu trip can include the Site Museum if the train and circuit letter leave an afternoon free. A 5-day Classic package can add Casa Concha on the Cusco city day. We put that in the WhatsApp options — not as a fake “free extra” if the timed ticket does not allow it.\n\nPeru Grand Travel · RUC 20603059302 · Av. El Sol 948 int. 320, Cusco. Send dates and pax; we reply with circuit letter + museum yes/no, not a generic “visit museums” paragraph."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Site Museum inside the Machu Picchu ticket?",
+      "a": "No. Museo de Sitio Manuel Chávez Ballón is near Puente Ruinas, below the citadel. Visit after you descend by Consettur bus or the afternoon you arrive in Aguas Calientes. Your citadel circuit is a separate timed ticket."
+    },
+    {
+      "q": "Should I do Casa Concha before or after Machu Picchu?",
+      "a": "Before, on a Cusco acclimatization day. Do not stack Casa Concha and Circuit 3A Huayna Picchu the morning after landing from Lima."
+    },
+    {
+      "q": "Which tour includes time for museums?",
+      "a": "Classic Machu Picchu 5D can add Casa Concha on the Cusco city day. Incredible 2D can add the Site Museum if the train and circuit letter leave an afternoon free. Ask on WhatsApp with dates — we will not invent a free extra that the ticket does not allow."
     }
   ],
   "relatedTourSlugs": [
-    "machu-picchu-challenge-8d",
     "classic-machu-picchu-5d",
-    "colonial-lima-and-sacred-land-of-the-incas-7d",
-    "spectacular-peru-10d",
-    "origins-of-the-incas-10d"
-  ]
+    "incredible-machu-picchu-2d",
+    "machu-picchu-express-3d"
+  ],
+  "category": "Machu Picchu"
 }

@@ -15,6 +15,7 @@ export type Tour = {
   difficulty?: string;
   categories: string[];
   heroImage: string;
+  heroImageAlt?: string;
   gallery: string[];
   galleryAlt?: string[];
   summary: string;
@@ -35,9 +36,11 @@ export type BlogPost = {
   publishedAt: string;
   modifiedAt: string;
   heroImage: string;
+  heroImageAlt?: string;
   intro: string;
   sections: { heading: string; body: string }[];
   bodyHtml?: string;
+  faq?: { q: string; a: string }[];
   relatedTourSlugs: string[];
   category?: string;
 };
@@ -82,6 +85,7 @@ export type PageContent = {
   heroHeadline?: string;
   heroSubtitle?: string;
   heroImage?: string;
+  heroImageAlt?: string;
   sections?: { heading: string; body: string }[];
   bodyHtml?: string;
   childLinks?: PageLink[];

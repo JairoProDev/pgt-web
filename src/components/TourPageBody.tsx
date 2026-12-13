@@ -19,6 +19,7 @@ import { breadcrumbSchema, faqSchema, tourProductSchema, touristTripSchema } fro
 import { siteConfig } from "@/lib/site";
 import { extraFaqsForTour } from "@/lib/tour-faq-extras";
 import { filterTourGallery } from "@/lib/tour-images";
+import { getToursBySlugs } from "@/lib/content";
 import type { Tour } from "@/lib/types";
 import type { Metadata } from "next";
 
@@ -93,6 +94,10 @@ export function TourPageBody({ tour, market = "en" }: { tour: Tour; market?: Mar
   const homeHref = withMarketPrefix(market, "/");
   const packagesHref = withMarketPrefix(market, "/packages/");
   const utm = `${market}_tour_${tour.slug}`;
+  const related = getToursBySlugs(
+    (tour.relatedTourSlugs ?? []).filter((s) => s !== tour.slug).slice(0, 4),
+    market,
+  );
 
   return (
     <>
@@ -148,12 +153,12 @@ export function TourPageBody({ tour, market = "en" }: { tour: Tour; market?: Mar
             </p>
 
             <div className="mt-6">
-              <TourGallery images={galleryImages} alts={tour.galleryAlt} heroAlt={tour.h1} />
+              <TourGallery images={galleryImages} alts={tour.galleryAlt} heroAlt={tour.heroImageAlt || tour.h1} />
             </div>
 
             <section className="mt-10">
               <h2 className="text-xl font-semibold text-pgt-blue">{copy.overview}</h2>
-              <p className="mt-3 leading-relaxed text-stone-600">{tour.summary}</p>
+              <p className="mt-3 text-base leading-relaxed text-stone-700 md:text-lg">{tour.summary}</p>
             </section>
 
             {tour.customHtml ? (
@@ -168,9 +173,22 @@ export function TourPageBody({ tour, market = "en" }: { tour: Tour; market?: Mar
               {tour.itinerary.length > 0 ? (
                 <div className="mt-4 space-y-6">
                   {tour.itinerary.map((day) => (
-                    <article key={day.day} className="rounded-lg border border-stone-200 p-4">
-                      <h3 className="font-semibold text-stone-900">{day.title}</h3>
-                      <p className="mt-2 text-sm leading-relaxed text-stone-600">{day.body}</p>
+                    <article key={day.day} className="rounded-xl border border-stone-200 bg-white p-5 shadow-sm">
+                      <h3 className="font-semibold text-stone-900">
+                        <span className="mr-2 inline-flex h-7 w-7 items-center justify-center rounded-full bg-pgt-blue text-xs font-bold text-white">
+                          {day.day}
+                        </span>
+                        {day.title}
+                      </h3>
+                      <div className="mt-3 space-y-3 text-sm leading-relaxed text-stone-600">
+                        {day.body
+                          .split(/\n\n+/)
+                          .map((para) => para.trim())
+                          .filter(Boolean)
+                          .map((para) => (
+                            <p key={para.slice(0, 48)}>{para}</p>
+                          ))}
+                      </div>
                     </article>
                   ))}
                 </div>
@@ -190,20 +208,30 @@ export function TourPageBody({ tour, market = "en" }: { tour: Tour; market?: Mar
               )}
             </section>
 
-            <section className="mt-10 grid gap-8 md:grid-cols-2">
-              <div>
+            <section className="mt-10 grid gap-6 md:grid-cols-2">
+              <div className="rounded-xl border border-emerald-100 bg-emerald-50/40 p-5">
                 <h2 className="text-xl font-semibold text-pgt-blue">{copy.includes}</h2>
-                <ul className="mt-3 space-y-1 text-sm text-stone-600">
+                <ul className="mt-3 space-y-2 text-sm text-stone-700">
                   {tour.included.map((item) => (
-                    <li key={item}>✓ {item}</li>
+                    <li key={item} className="flex gap-2">
+                      <span className="font-bold text-emerald-700" aria-hidden>
+                        ✓
+                      </span>
+                      <span>{item}</span>
+                    </li>
                   ))}
                 </ul>
               </div>
-              <div>
+              <div className="rounded-xl border border-rose-100 bg-rose-50/30 p-5">
                 <h2 className="text-xl font-semibold text-pgt-blue">{copy.excludes}</h2>
-                <ul className="mt-3 space-y-1 text-sm text-stone-600">
+                <ul className="mt-3 space-y-2 text-sm text-stone-700">
                   {tour.excluded.map((item) => (
-                    <li key={item}>✗ {item}</li>
+                    <li key={item} className="flex gap-2">
+                      <span className="font-bold text-rose-700" aria-hidden>
+                        ✗
+                      </span>
+                      <span>{item}</span>
+                    </li>
                   ))}
                 </ul>
               </div>
@@ -244,6 +272,39 @@ export function TourPageBody({ tour, market = "en" }: { tour: Tour; market?: Mar
             </div>
           </aside>
         </div>
+
+        {related.length > 0 && (
+          <section className="mt-14 border-t border-stone-200 pt-10">
+            <h2 className="text-xl font-semibold text-pgt-blue">
+              {market === "es" ? "También te puede interesar" : market === "pt" ? "Você também pode gostar" : "You may also like"}
+            </h2>
+            <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {related.map((r) => (
+                <li key={r.slug}>
+                  <Link
+                    href={tourPath(market, r.slug)}
+                    className="block overflow-hidden rounded-xl border border-stone-200 bg-white shadow-sm transition hover:border-pgt-orange/50 hover:shadow-md"
+                  >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={r.heroImage}
+                      alt={r.heroImageAlt || r.h1}
+                      className="aspect-[16/10] w-full object-cover"
+                      loading="lazy"
+                    />
+                    <div className="p-3">
+                      <p className="line-clamp-2 text-sm font-semibold text-stone-900">{r.h1}</p>
+                      <p className="mt-1 text-xs text-stone-500">
+                        {displayDuration(r)}
+                        {isTrustedPrice(r) ? ` · ${formatPriceLabel(r, market)}` : ""}
+                      </p>
+                    </div>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {faqs.length > 0 && (
           <HubFAQ
